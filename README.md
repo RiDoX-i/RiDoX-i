@@ -35,13 +35,7 @@ I build **full-stack web apps, mobile apps and software tools** — from the dat
 | | Project | What it is | Stack |
 |:-:|---|---|---|
 | 🏋️ | **[Metal Strength](https://metalstrength.fit)** | Workout tracker that logs every session and generates training programs — web, Android (Google Play), iOS in testing | TypeScript · Kotlin · Swift · Supabase |
-| 🍽️ | **Restaurant group platform** *(BlackPearl)* | Admin dashboard (stock, staff, schedules) + customer ordering & payment validation | React · TypeScript · Supabase · Docker · GitLab CI |
-| 🤖 | **Trading Bots** 🔒 | Algorithmic crypto trading strategies, backtesting & dry-run | Python · Freqtrade |
-| ⚫ | **[Othello](https://github.com/RiDoX-i/Othello)** | Othello board game with menu and full rules engine — Bachelor project (UVSQ) | Processing |
-| 🏃 | **[Sportify](https://github.com/RiDoX-i/web-project)** | Sports-class booking platform with member area, quotes & contact forms | PHP · MySQL · Bootstrap |
-| 🧱 | **[Tetris](https://github.com/RiDoX-i/Tetris)** | Classic Tetris remake — Bachelor project (Université de Limoges) | Processing |
-
-<sub>🔒 Private repository</sub>
+| 🍽️ | **Restaurant group platform** *(BlackPearl)*<br/>🔗 [black-pearl-31.com](https://black-pearl-31.com) · [crazytoasty.fr](https://crazytoasty.fr) | Live websites of two Toulouse restaurants (Black Pearl, Crazy Toasty) with online ordering & payment validation + admin dashboard (stock, staff, schedules) | React · TypeScript · Supabase · Docker · GitLab CI |
 
 ## 📊 GitHub activity
 
