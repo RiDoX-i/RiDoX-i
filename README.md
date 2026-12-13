@@ -19,7 +19,7 @@ I build **full-stack web apps, mobile apps and software tools** — from the dat
 
 - 🎓 **Master's student in Software Engineering (M.Eng.)** at **UQAM** — Université du Québec à Montréal
 - 💼 **3 developer experiences** — BlackPearl *(full-stack intern)*, OuedKniss *(web app developer)*, Djezzy *(web developer intern)*
-- 🏋️ Building **[Metal Strength](https://metalstrength.fit)**, a strength-training app live on the web and Google Play
+- 🏋️ Building **[Metal Strength](https://metalstrength.fit)**, a strength-training app live on the web and [Google Play](https://play.google.com/store/apps/details?id=fit.metalstrength.app)
 - ⚙️ Used to shipping with **Agile/Scrum, Git, CI/CD and Docker**
 
 ## 🛠️ Tech stack
@@ -34,7 +34,7 @@ I build **full-stack web apps, mobile apps and software tools** — from the dat
 
 | | Project | What it is | Stack |
 |:-:|---|---|---|
-| 🏋️ | **[Metal Strength](https://metalstrength.fit)** | Workout tracker that logs every session and generates training programs — web, Android (Google Play), iOS in testing | TypeScript · Kotlin · Swift · Supabase |
+| 🏋️ | **[Metal Strength](https://metalstrength.fit)**<br/>🔗 [metalstrength.fit](https://metalstrength.fit) · [Google Play](https://play.google.com/store/apps/details?id=fit.metalstrength.app) | Workout tracker that logs every session and generates training programs — web, Android (Google Play), iOS in testing | TypeScript · Kotlin · Swift · Supabase |
 | 🍽️ | **Restaurant group platform** *(BlackPearl)*<br/>🔗 [black-pearl-31.com](https://black-pearl-31.com) · [crazytoasty.fr](https://crazytoasty.fr) | Live websites of two Toulouse restaurants (Black Pearl, Crazy Toasty) with online ordering & payment validation + admin dashboard (stock, staff, schedules) | React · TypeScript · Supabase · Docker · GitLab CI |
 
 ## 📊 GitHub activity
