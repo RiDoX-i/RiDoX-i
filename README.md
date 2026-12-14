@@ -18,7 +18,7 @@
 I build **full-stack web apps, mobile apps and software tools** — from the database schema to the last pixel on screen.
 
 - 🎓 **Master's student in Software Engineering (M.Eng.)** at **UQAM** — Université du Québec à Montréal
-- 💼 **3 developer experiences** — BlackPearl *(full-stack intern)*, OuedKniss *(web app developer)*, Djezzy *(web developer intern)*
+- 💼 **Full-stack developer internship** at **BlackPearl** — restaurant group platform in Toulouse
 - 🏋️ Building **[Metal Strength](https://metalstrength.fit)**, a strength-training app live on the web and [Google Play](https://play.google.com/store/apps/details?id=fit.metalstrength.app)
 - ⚙️ Used to shipping with **Agile/Scrum, Git, CI/CD and Docker**
 
